@@ -8,4 +8,4 @@ and Linux, and the app checks the latest release here for updates.
 
 This repository holds no source code, only the files attached to each release.
 
-Copyright notices about a track in the player's catalog go to <dmca@tiamatplayer.com>.
+Copyright notices about a track in the player's catalog go to <dmca@freelistening.app>.
